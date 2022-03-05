@@ -21,12 +21,14 @@
 6. Para rodar os teste separadamente selecione **QuestaoUmTeste.java, QuestaoDoisTeste.java ou QuestãoTresTeste.java** e os execute.
 
 <h2>✅ Requisitos</h2>
-Java 11 ou superior - https://www.oracle.com/java/technologies/downloads
+Java 11 ou superior 
+
+[Link download Java](https://www.oracle.com/java/technologies/downloads)
 
 
 <h2>💻 Tecnologias utilizadas </h2>
 
-Para o desenvolvivemto foram utilizadas as seguintes tecnologias:
+Para o desenvolvimento foram utilizadas as seguintes tecnologias:
 
 >* Java - Linguagem de programação;
 >* JUnit - Testes unitários.
